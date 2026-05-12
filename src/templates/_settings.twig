@@ -1,0 +1,12 @@
+{% import "_includes/forms" as forms %}
+
+{{ forms.textField({
+    label: "Widget ID",
+    id: 'widgetId',
+    name: 'widgetId',
+    value: settings.widgetId,
+    placeholder: 'abce86a6fc7a473d82f7cca4qrbh0oln',
+    instructions: 'Enter your Clym Widget ID. Log in at [auth.clym.io](https://auth.clym.io) to find it. No account? Register at [register.clym.io](https://register.clym.io). [Learn more](https://knowledge.clym.io/en/article/clym-plugins-jeagzs/)',
+    autofocus: true,
+    errors: settings.getErrors('widgetId')
+}) }}

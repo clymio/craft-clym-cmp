@@ -1,0 +1,36 @@
+{
+    "name": "clymio/craft-clym-cmp",
+    "description": "Integrate the Clym Widget into your Craft CMS site. Learn more: https://knowledge.clym.io/en/article/clym-plugins-jeagzs/",
+    "type": "craft-plugin",
+    "version": "1.0.0",
+    "keywords": ["craft", "cms", "plugin", "consent", "gdpr", "ccpa", "cmp", "cookie", "clym"],
+    "homepage": "https://github.com/clymio/craft-clym-cmp",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Clym Inc.",
+            "homepage": "https://clym.io",
+            "email": "support@clym.io"
+        }
+    ],
+    "require": {
+        "php": ">=8.0.0",
+        "craftcms/cms": "^4.0.0 || ^5.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "clymio\\clymcmp\\": "src/"
+        }
+    },
+    "extra": {
+        "class": "clymio\\clymcmp\\ClymCmp",
+        "handle": "clym-cmp",
+        "name": "Clym CMP",
+        "developer": "Clym Inc.",
+        "developerUrl": "https://clym.io",
+        "documentationUrl": "https://knowledge.clym.io/en/article/clym-plugins-jeagzs/",
+        "changelogUrl": "https://raw.githubusercontent.com/clymio/craft-clym-cmp/main/CHANGELOG.md",
+        "description": "Integrate the Clym Widget into your Craft CMS site. Learn more: https://knowledge.clym.io/en/article/clym-plugins-jeagzs/",
+        "schemaVersion": "1.0.0"
+    }
+}
